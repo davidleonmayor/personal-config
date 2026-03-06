@@ -1,0 +1,195 @@
+{
+  "liveshare.guestApprovalRequired": true,
+  "tabnine.experimentalAutoImports": true,
+  "explorer.confirmDelete": false,
+  "liveServer.settings.donotShowInfoMsg": true,
+  "explorer.confirmDragAndDrop": false,
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "editor.linkedEditing": true,
+  "[python]": {
+    // "editor.formatOnType": true
+  },
+  "material-icon-theme.activeIconPack": "nest",
+  "terminal.integrated.env.linux": {},
+  "editor.cursorStyle": "block",
+  // "editor.folding": true,
+  // "editor.foldingStrategy": "indentation",
+  "terminal.integrated.env.windows": {},
+  "redhat.telemetry.enabled": false,
+  "github.copilot.enable": {
+    "*": false,
+    "plaintext": true,
+    "markdown": true,
+    "scminput": false,
+    "typescriptreact": false,
+    "typescript": false
+  },
+  "terminal.integrated.defaultProfile.windows": "Ubuntu-22.04 (WSL)",
+  "nxConsole.showNodeVersionOnStartup": false,
+  "[javascriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "vscode.typescript-language-features"
+  },
+  "material-icon-theme.folders.theme": "specific",
+  "[jsonc]": {
+    "editor.defaultFormatter": "vscode.json-language-features"
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[css]": {
+    "editor.defaultFormatter": "vscode.css-language-features"
+  },
+  "editor.renderWhitespace": "none",
+  "editor.wordWrap": "on",
+  // "editor.language.colorizedBracketPairs": [],
+  "editor.renderLineHighlightOnlyWhenFocus": true,
+  // "editor.bracketPairColorization.independentColorPoolPerBracketType": true
+  "editor.bracketPairColorization.enabled": true,
+  "editor.guides.bracketPairs": "active",
+  "editor.guides.indentation": false,
+  "editor.cursorSmoothCaretAnimation": "on",
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnPaste": true,
+  "editor.formatOnSave": true,
+  // "editor.formatOnType": true,
+  "editor.matchBrackets": "always",
+  "workbench.editor.showTabs": "none",
+  "workbench.tree.indent": 18,
+  "workbench.iconTheme": "material-icon-theme",
+  "autofold.default": 2,
+  "workbench.statusBar.visible": true,
+  "workbench.activityBar.location": "top",
+  "[cpp]": {
+    "editor.defaultFormatter": "ms-vscode.cpptools"
+  },
+  "[java]": {
+    "editor.defaultFormatter": "redhat.java"
+  },
+  "[astro]": {
+    "editor.defaultFormatter": "astro-build.astro-vscode"
+  },
+  "git.autofetch": true,
+  "[html]": {
+    "editor.defaultFormatter": "vscode.html-language-features"
+  },
+  "git.enableSmartCommit": true,
+  "github.copilot.editor.enableAutoCompletions": true,
+  "breadcrumbs.enabled": false,
+  "workbench.sideBar.location": "right",
+  "editor.fontSize": 15.5,
+  "tailwind-fold.autoFold": true,
+  "editor.minimap.renderCharacters": false,
+  "editor.minimap.enabled": false,
+  "[prisma]": {
+    "editor.defaultFormatter": "Prisma.prisma"
+  },
+  "editor.lineHeight": 1.2,
+  "files.eol": "\n",
+  "terminal.integrated.profiles.windows": {
+    "PowerShell": {
+      "source": "PowerShell",
+      "icon": "terminal-powershell"
+    },
+    "Command Prompt": {
+      "path": [
+        "${env:windir}\\Sysnative\\cmd.exe",
+        "${env:windir}\\System32\\cmd.exe"
+      ],
+      "args": [],
+      "icon": "terminal-cmd"
+    },
+    "Git Bash": {
+      "source": "Git Bash"
+    },
+    "Ubuntu-22.04 (WSL)": {
+      "path": "C:\\WINDOWS\\System32\\wsl.exe",
+      "args": [
+        "-d",
+        "Ubuntu-22.04"
+      ]
+    }
+  },
+  "workbench.panel.showLabels": false,
+  "workbench.colorTheme": "Ayu Mirage",
+  "workbench.editorAssociations": {
+    "*.copilotmd": "vscode.markdown.preview.editor",
+    "*.pdf": "default"
+  },
+  "cmake.configureArgs": [
+    "-DCMAKE_TOOLCHAIN_FILE=/home/david/develop/simple_engine/vcpkg/scripts/buildsystems/vcpkg.cmake"
+  ],
+  "cmake.pinnedCommands": [
+    "workbench.action.tasks.configureTaskRunner",
+    "workbench.action.tasks.runTask"
+  ],
+  "github.copilot.nextEditSuggestions.enabled": false,
+  "sqldeveloper.sqlHistory.historyLimit": 500,
+  "sqldeveloper.telemetry.enabled": true,
+  "eslint.run": "onSave",
+  "[php]": {
+    "editor.defaultFormatter": "DEVSENSE.phptools-vscode"
+  },
+  "[oracle-sql]": {
+    "editor.defaultFormatter": "Oracle.sql-developer"
+  },
+  "notebook.cellToolbarLocation": {
+    "default": "right",
+    "jupyter-notebook": "right"
+  },
+  "notebook.lineNumbers": "on",
+  "diffEditor.ignoreTrimWhitespace": false,
+  "files.autoSave": "onWindowChange",
+  "docker.extension.enableComposeLanguageServer": false,
+  "chat.sendElementsToChat.attachImages": false,
+  "liveServer.settings.useLocalIp": true,
+  "liveServer.settings.port": 5200,
+  "remote.SSH.remotePlatform": {
+    "85.239.236.158": "linux",
+    "89.117.23.31": "linux"
+  },
+  "hediet.vscode-drawio.resizeImages": null,
+  "mdb.mcp.server": "prompt",
+  "chat.instructionsFilesLocations": {
+    ".github/instructions": true,
+    ".claude/rules": true,
+    "~/.copilot/instructions": true,
+    "~/.claude/rules": true,
+    "/tmp/postman-collections-post-response.instructions.md": true,
+    "/tmp/postman-collections-pre-request.instructions.md": true,
+    "/tmp/postman-folder-post-response.instructions.md": true,
+    "/tmp/postman-folder-pre-request.instructions.md": true,
+    "/tmp/postman-http-request-post-response.instructions.md": true,
+    "/tmp/postman-http-request-pre-request.instructions.md": true,
+    "C:\\Users\\jdavi\\AppData\\Local\\Temp\\postman-collections-post-response.instructions.md": true,
+    "C:\\Users\\jdavi\\AppData\\Local\\Temp\\postman-collections-pre-request.instructions.md": true,
+    "C:\\Users\\jdavi\\AppData\\Local\\Temp\\postman-folder-post-response.instructions.md": true,
+    "C:\\Users\\jdavi\\AppData\\Local\\Temp\\postman-folder-pre-request.instructions.md": true,
+    "C:\\Users\\jdavi\\AppData\\Local\\Temp\\postman-http-request-post-response.instructions.md": true,
+    "C:\\Users\\jdavi\\AppData\\Local\\Temp\\postman-http-request-pre-request.instructions.md": true
+  },
+  "[dockercompose]": {
+    "editor.insertSpaces": true,
+    "editor.tabSize": 2,
+    "editor.autoIndent": "advanced",
+    "editor.quickSuggestions": {
+      "other": true,
+      "comments": false,
+      "strings": true
+    },
+    "editor.defaultFormatter": "redhat.vscode-yaml"
+  },
+  "[github-actions-workflow]": {
+    "editor.defaultFormatter": "redhat.vscode-yaml"
+  },
+  "sqldeveloper.format.indentation.identSpaces": 2,
+  "sqldeveloper.datagrid.fontFamily": "'Droid Sans Mono', monospace"
+}
